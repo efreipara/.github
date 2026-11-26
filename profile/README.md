@@ -7,9 +7,9 @@
 **Le club de parachutisme de l'[Efrei](https://efrei.fr)**
 
 [![Site](https://img.shields.io/badge/site-efreipara.fr-092954)](https://efreipara.fr)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/mYKagj9XR3)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/efreipara)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://linkedin.com/company/efrei-para)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://efreipara.fr/discord)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://efreipara.fr/instagram)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://efreipara.fr/linkedin)
 
 [**efreipara.fr**](https://efreipara.fr) · [activités](https://efreipara.fr/activites) · [galerie](https://efreipara.fr/galerie) · [rejoindre](https://efreipara.fr/rejoindre) · [contact](https://efreipara.fr/contact)
 
@@ -36,7 +36,7 @@
 
 ## 💬 Nous rejoindre
 
-Le [**Discord**](https://discord.gg/mYKagj9XR3) est le principal canal du club : rejoins-le, puis deviens membre depuis [efreipara.fr/rejoindre](https://efreipara.fr/rejoindre).
+Le [**Discord**](https://efreipara.fr/discord) est le principal canal du club : rejoins-le, puis deviens membre depuis [efreipara.fr/rejoindre](https://efreipara.fr/rejoindre).
 
 ## 📧 Contact
 
